@@ -1,0 +1,127 @@
+LOCUS       NZ_CP136134.1_WP_010298930.1_to_WP_005974400.1 2947 bp    DNA              UNK 01-JAN-1980
+DEFINITION  Region from protein_id WP_010298930.1 to WP_005974400.1.
+ACCESSION   NZ_CP136134.1_WP_010298930.1_to_WP_005974400.1
+VERSION     NZ_CP136134.1_WP_010298930.1_to_WP_005974400.1
+KEYWORDS    .
+SOURCE      .
+  ORGANISM  .
+            .
+FEATURES             Location/Qualifiers
+     gene            complement(1..267)
+                     /gene="iraP"
+                     /locus_tag="RND66_RS14205"
+     CDS             complement(1..267)
+                     /gene="iraP"
+                     /locus_tag="RND66_RS14205"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_005974400.1"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="anti-adapter protein IraP"
+                     /protein_id="WP_039285735.1"
+                     /translation="MNNILSHLLIKLAEKEVGEKALNAKIESLEMLISAIVSTLDDSKI
+                     NELNRKIEGVVADASQRQDEHNYLALELLAKNINRITTVSLRE"
+     gene            complement(<660..929)
+                     /locus_tag="RND66_RS14210"
+                     /pseudo=""
+     CDS             complement(<660..929)
+                     /locus_tag="RND66_RS14210"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_017802760.1"
+                     /GO_function="GO:0003700 - DNA-binding transcription factor
+                     activity [Evidence IEA]"
+                     /GO_process="GO:0006355 - regulation of DNA-templated
+                     transcription [Evidence IEA]"
+                     /note="incomplete; partial in the middle of a contig;
+                     missing C-terminus; Derived by automated computational
+                     analysis using gene prediction method: Protein Homology."
+                     /pseudo=""
+                     /codon_start=1
+                     /transl_table=11
+                     /product="LysR family transcriptional regulator"
+     gene            1309..1384
+                     /locus_tag="RND66_RS14215"
+     tRNA            1309..1384
+                     /locus_tag="RND66_RS14215"
+                     /product="tRNA-Asn"
+                     /inference="COORDINATES: profile:tRNAscan-SE:2.0.12"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: tRNAscan-SE."
+                     /anticodon=(pos:3212360..3212362,aa:Asn,seq:gtt)
+     gene            1775..2947
+                     /locus_tag="RND66_RS14220"
+     CDS             1775..2947
+                     /locus_tag="RND66_RS14220"
+                     /EC_number="3.1.-.-"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_010298930.1"
+                     /GO_component="GO:0005829 - cytosol [Evidence IEA]"
+                     /GO_function="GO:0016787 - hydrolase activity [Evidence
+                     IEA]"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /codon_start=1
+                     /transl_table=11
+                     /product="dienelactone hydrolase family protein"
+                     /protein_id="WP_043901883.1"
+                     /translation="MRHHSIASFTRVTVITALFCLSFSSIATPMNASLKNQQFEGLIRE
+                     PLSLQVTLDNGKPAVLDAFVTRPVSQTKLPVVVITNGTVGTAEFDRWEMNPNRESSTAL
+                     TFARHGYAAVTVLREGYGYSSGGAEYSGGSCKQPLHKLAGEKDTRDMLAALEAIRRQPW
+                     ASPDKAVLAGMSAGGFAVLATSAANPPGVQAIINFDGGRGSIDGKSLCDKTGLINAFAT
+                     YGLTARIPSLWLYSSNDQSFTPEMGKAFYDAYRNGGGKAEFIEMPAFEKNGHVFMDTAP
+                     EDFWWKTVAGFLAQQHLPVEEVVTLPVTHLTPPADLNNLAGKKAFRQYEAARLYEKAFA
+                     TNKNGAWGTAYWARTGHEAADIAVKNCEKFQHKKAVSCTVYAINDEVVKK"
+ORIGIN
+        1 ttattcccgc aatgaaacgg ttgtgattcg attgatgttt tttgccaata gttcgagagc
+       61 taagtaatta tgttcatcct gccgctgtga agcatcagca acgacacctt ctatctttct
+      121 atttaactca ttgattttac tgtcatcaag tgttgaaaca atagcagaaa tcagcatctc
+      181 taacgattca atcttcgcgt taagcgcttt ttctccaact tctttttctg ccaactttat
+      241 taaaagatga gagaggatat tattcatttg aactccttaa tcaaaaaaat aaccgtcata
+      301 cacccataag gcaacacctg ttcttggtgc acaggattag agaaaacata acgaagatta
+      361 atgtaacact gtgaatggcc tgaccgctag tgtctattat cattttaagg aaatcatatt
+      421 cacacggcag caataaaatg aagttgcaga taaataaacc aaataaataa aaaaactaaa
+      481 aaaccatttt atttttaaga gcaaaaatcc ctgctttgag gaagccagat aatgctatga
+      541 gttgtgatag tcttcacaaa aaaataagaa agagcactat ttttatcgaa catctgacac
+      601 aaaaatctga tgagtagcca gccatcggga aatggctggc tctatggcta cgcttacgca
+      661 ctcattgatt gtcgtgcgcc actcaccgca tcctttgcct gttcgcactg tgacaatatc
+      721 gtctgtgcat gagaataaag aattttcccc gcctcggtgg gcgtcacacc acgccggctc
+      781 cgtaccagca gctgtttttc gagttcactc tccagcgtcg cgacctgctg gctcagcgcc
+      841 ggttgtgcaa tatgcaacaa ctcagcagcc tgtgtcaggc taccgatatc aacgattttc
+      901 acaaaatact tgagccgtct aagattcatg tctgcctcct gagtagttac cctaaagagg
+      961 tagcaaaaag cgcgccatat tatgtttcta tgcctaagaa aaagtgatac ctcattgata
+     1021 agccacaggt aaaataagga aaagcaatga ttctgctaac caaaacgcct gattctgttt
+     1081 gggaaacccg tcatcaagcc cataccaacc tgcaccatct taaagcaacc cctgctattt
+     1141 tagggtgcaa acccgcccgc gactcagcgt atttcattgc tttccagtgc tcaacttgag
+     1201 caataatttc aatatgttgg ttattagttc ggcaatcaaa cgcaccaagc gataacagcc
+     1261 tttgacaacc cgaaacgctc ccgctattat ccatcgcact taatcgattc ctctgtagtt
+     1321 cagtcggtag aacggcggac tgttaatccg tatgtcactg gttcgagtcc agtcagagga
+     1381 gccaaattta gaaaatcccg cttaaggtaa cttaagcggg atttttgttt ttatcatctt
+     1441 attcaatgcc ttcgcgtgca aacgtctttc cggcacacat tctgttttcc ctcggcatcg
+     1501 ggagaatctg gtggtcagat ttggggtctt tccggttcga tgacgaagtg acccccaaat
+     1561 gcctcttagc gactgtctcg tcacagagcg aaactcacag cgcccaaacg ttctgataac
+     1621 cccttaaaac tatccaactc acacggccta tgcatttatt taaaccgcag ctcaatagac
+     1681 cttctgttgc cgttgaggcc gaaatgaata cctgatattc atcgacgcgc gttgaacgaa
+     1741 aaacctcatc aaacacttgc taaggttaac aaaaatgcga catcactcta tagccagctt
+     1801 caccagagta accgtcatta ctgcattgtt ttgtctctcc ttttcttcca tcgccacccc
+     1861 aatgaatgct tcactaaaga accagcaatt cgaaggcctg atcagggaac cactttcgtt
+     1921 gcaggttaca ctggataatg gtaagcccgc cgtactcgat gccttcgtca cccgaccagt
+     1981 cagccagaca aagctccctg tggtggtgat cacgaatggc accgtaggta cggccgaatt
+     2041 tgatcgctgg gaaatgaatc caaaccgcga atcgtcaacg gcgcttacct ttgcgcgcca
+     2101 cggctatgcc gcggtgaccg ttctacggga ggggtacggt tattcaagcg gtggggctga
+     2161 atattcaggc ggttcctgta agcaaccgct gcataagctg gctggtgaaa aagacacccg
+     2221 agatatgctg gccgcgcttg aggcaataag gcgccaaccc tgggcctcac cggataaagc
+     2281 agtgctggca ggaatgtctg cgggcggttt tgccgtgctg gcaaccagtg cggccaaccc
+     2341 tcccggcgtt caggctatca tcaattttga cggaggcaga ggttccatag acggcaaatc
+     2401 actttgtgac aaaacaggtc tgattaacgc gttcgccacg tatggcctca ctgcacgcat
+     2461 cccttccctg tggctctatt ccagcaacga tcaatctttc accccggaaa tgggcaaagc
+     2521 attttatgac gcctatcgca acggtggtgg taaagcggaa tttatcgaaa tgcccgcttt
+     2581 tgaaaaaaat ggacacgtct ttatggatac agccccggag gatttctggt ggaaaaccgt
+     2641 ggcgggattc cttgcgcagc aacacttgcc agtcgaggaa gtcgtgacct taccggtaac
+     2701 acatcttact ccccccgcag acctgaataa tcttgcaggc aaaaaggcat tcagacaata
+     2761 cgaagcagca cggctttatg agaaagcgtt tgcgacaaac aaaaacgggg cctggggtac
+     2821 ggcatactgg gcaagaaccg gccatgaggc ggctgacatc gccgttaaga actgtgaaaa
+     2881 attccagcac aaaaaggcgg tgagttgcac ggtctatgcc atcaatgatg aggtggtaaa
+     2941 aaaatag
+//

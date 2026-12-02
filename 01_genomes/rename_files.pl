@@ -32,8 +32,11 @@ while (my $line = <GENOMES_LIST>) {
 	    foreach my $filename (@files) {
 		if ($filename =~ m/$accession/) {
 		    warn "$filename exists\n";
+		    $genome_name =~ s/^\s+//g;
+		    $genome_name =~ s/\s+$//g;
 		    $genome_name =~ s/\s+/_/g;
-		    $genomes_list{$filename} = $genome_name;
+		    		    
+		    $genomes_list{$filename} = "$accession.$genome_name";
 		} else {
 		    #warn "It's not file '$filename'";
 		}	    

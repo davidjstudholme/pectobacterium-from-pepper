@@ -1,0 +1,5 @@
+Reference used	GCA_000754695_1_ASM75469v1_genomic
+Reference genome length	4831535
+Total gap length	2422668
+Core genome length	2408867
+Total SNPs	498095

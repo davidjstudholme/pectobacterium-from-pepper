@@ -87,3 +87,6 @@ parsnp.maf
 wget-log
 
 checkm_out
+# Large IQ-TREE analysis files
+03_workdir/results/pectobacterium_brasiliense_iqtree_stats.txt
+03_workdir/results/pectobacterium_brasiliense_iqtree_comparisons.txt
