@@ -13,4 +13,4 @@ Nikola Đorđević and
 David J. Studholme.
 
 
-- [01_genomes] Obtaining genome assemblies from public databases.  
+- [01_genomes](01_genomes) Obtaining genome assemblies from public databases.  
