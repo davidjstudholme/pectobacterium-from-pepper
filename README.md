@@ -13,4 +13,7 @@ Nikola Đorđević and
 David J. Studholme.
 
 
-- [01_genomes](01_genomes) Obtaining genome assemblies from public databases.  
+- [01_genomes](01_genomes): Obtaining genome assemblies from public databases.
+- [02_ref](02_ref): Obtaining genome assembly for use as reference in PhaME phylogenomic analysis.
+- [03_workdir](03_workdir): Working directory for PhaME phylogenomic analysis.
+- [04_phame](04_phame): Contains PhaME configuration file and commands to execute PhaME. 
