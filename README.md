@@ -1,19 +1,124 @@
-# Genomes of _Pectobacterium brasiliense_ / "_Pectobacterium nicotianae_" isolated from pepper
+# Comparative genomics of *Pectobacterium brasiliense* isolated from pepper in Serbia
 
-This repository records the bioinformatics methods, workflow and results for our manuscript
-"Genome sequences of soft-rot bacteria isolated from pepper in
-Serbia belonging to a divergent lineage of _Pectobacterium brasiliense_"
-authored by
-Tatjana Popović Milovanović,
-Renata Ilicic,
-Nenad Trkulja,
-Vojislav Trkulja,
-Aleksandra Jelušić,
-Nikola Đorđević and
-David J. Studholme.
+This repository documents the bioinformatics methods, workflow and results associated with our research article:
 
+**Genome sequences of soft-rot bacteria isolated from pepper in Serbia belonging to a divergent lineage of *Pectobacterium brasiliense***
 
-- [01_genomes](01_genomes): Obtaining genome assemblies from public databases.
-- [02_ref](02_ref): Obtaining genome assembly for use as reference in PhaME phylogenomic analysis.
-- [03_workdir](03_workdir): Working directory for PhaME phylogenomic analysis.
-- [04_phame](04_phame): Contains PhaME configuration file and commands to execute PhaME. 
+Tatjana Popović Milovanović, Renata Ilicic, Nenad Trkulja, Vojislav Trkulja, Aleksandra Jelušić, Nikola Đorđević and David J. Studholme.
+
+Accepted for publication in *Microbial Genomics* (December 2026). The full citation and DOI will be added when available.
+
+## Background
+
+In September 2023, bacterial soft rot was observed on pepper (*Capsicum annuum*) in Serbia. Three isolates, PP1, PP2 and PP5, were characterised by pathogenicity tests, biochemical analyses, multilocus sequence analysis and whole-genome sequencing.
+
+Comparative genomics placed the isolates within a divergent lineage of *P. brasiliense*. The study also investigated variation in accessory gene content, including endoglucanase S and a putative integrative and conjugative element (ICE) with similarities to ICEKp7.
+
+This repository provides a record of the computational analyses underlying the study, including commands, custom scripts, input lists, environment specifications and selected results.
+
+## Overview of the analyses
+
+```mermaid
+flowchart TD
+    A["Sequencing reads"] --> B["Read trimming and genome assembly"]
+    B --> C["Study genomes"]
+    D["Public genome assemblies and metadata"] --> E["Comparative genome dataset"]
+    C --> E
+    E --> F["Assembly quality assessment"]
+    E --> G["Phylogenomics: PhaME / FastTree"]
+    E --> H["Genome taxonomy: FastANI / GTDB-Tk"]
+    E --> I["Comparative gene content"]
+    I --> J["Endoglucanase S"]
+    I --> K["ICE and yersiniabactin regions"]
+```
+
+## Repository organisation
+
+The numbered directories reflect the development of the project rather than a strictly sequential pipeline.
+
+### Genome acquisition, assembly and quality assessment
+
+| Directory | Contents |
+| --- | --- |
+| [01_genomes](01_genomes) | Accession lists, NCBI Datasets download commands and a Perl script for creating informative genome filenames. |
+| [02_ref](02_ref) | Acquisition of the reference genome used for PhaME. |
+| [05_sequence_reads](05_sequence_reads) | Sequencing metadata. |
+| [07_trimmed](07_trimmed) | Trim Galore commands and trimming reports; paired-end read trimming with a quality threshold of 30. |
+| [08_unicycler](08_unicycler) | Unicycler assembly commands and retained assembly-related files. |
+| [09_quast](09_quast) | QUAST commands and assembly quality results. |
+
+### Phylogenomics and genome-based taxonomy
+
+| Directory | Contents |
+| --- | --- |
+| [03_workdir](03_workdir) | PhaME input lists, working-directory commands and retained results. |
+| [04_phame](04_phame) | PhaME configuration, execution commands and Conda package list. The configuration specifies reference assembly GCA_000754695.1, FastTree and a SNP filtering threshold of 0.6. |
+| [11_all_Pectobacterium](11_all_Pectobacterium) | Broader genus-wide genome dataset, metadata and phylogenomic tree. |
+| [12_fastani](12_fastani) | Pairwise ANI calculations, Conda environment specifications, ANI matrices, heatmaps, dendrogram and iTOL annotations. |
+| [13_GTDB-Tk](13_GTDB-Tk) | GTDB-Tk v2.8.0 classification commands, results and iTOL annotation for database release R232. |
+| [98_genomes_metadata](98_genomes_metadata) | Genome metadata and associated retrieval scripts. |
+
+Digital DNA–DNA hybridisation (dDDH) was additionally investigated using the [Type (Strain) Genome Server (TYGS)](https://tygs.dsmz.de/). See the [study analysis report](https://tygs.dsmz.de/user_results/470502?guid=eb7900a7-86af-419d-9f5e-d84f5eb742cc).
+
+### Comparative gene content and mobile genetic elements
+
+| Directory | Contents |
+| --- | --- |
+| [14_endoglucanase_S](14_endoglucanase_S) | TBLASTN searches using protein MHG0286679.1, custom Python analysis and Clinker comparisons. |
+| [15_ICEKp7](15_ICEKp7) | GenBank region extraction and Clinker comparisons with ICEKp7. |
+| [16_ICE](16_ICE) | Comparative analysis of the putative ICE across multiple strains, including extracted genomic regions and Clinker output. |
+| [17_yersiniabactin](17_yersiniabactin) | GenBank files, commands and Clinker output associated with the yersiniabactin comparison. |
+
+## Selected results and reusable data
+
+| Resource | File |
+| --- | --- |
+| Genus-wide phylogenomic tree (Newick) | [FastTree output](11_all_Pectobacterium/pectobacterium_project_fastree_all.fasttree) |
+| Pairwise ANI matrix | [CSV](12_fastani/pectobacterium_ANI_matrix.csv) |
+| ANI heatmap | [PDF](12_fastani/pectobacterium_ANI_heatmap.pdf) |
+| ANI dendrogram | [PDF](12_fastani/pectobacterium_ANI_dendrogram.pdf) |
+| GTDB-Tk tree annotation | [iTOL colour strip](13_GTDB-Tk/itol_gtdb_colorstrip.txt) |
+| Genus-wide genome metadata | [TSV](11_all_Pectobacterium/genomes-metadata.tsv) |
+| Additional genome metadata | [TSV](98_genomes_metadata/genomes-metadata.tsv) |
+| ICEKp7 comparison | [Clinker HTML](15_ICEKp7/ICEKp7.all.clinker.html) |
+| ICE comparison | [Clinker HTML](16_ICE/ICE.all.clinker.html) |
+| Yersiniabactin comparison | [Clinker HTML](17_yersiniabactin/ICEKp7.all.clinker.html) |
+
+The Clinker HTML files can be downloaded and opened in a web browser for interactive exploration.
+
+## Principal software and resources
+
+| Software or resource | Application |
+| --- | --- |
+| [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/) | Genome assembly acquisition |
+| [Trim Galore](https://github.com/FelixKrueger/TrimGalore) | Sequencing read trimming |
+| [Unicycler](https://github.com/rrwick/Unicycler) | Genome assembly |
+| [QUAST](https://github.com/ablab/quast) | Assembly quality assessment |
+| [PhaME](https://github.com/LANL-Bioinformatics/PhaME) | Whole-genome SNP-based phylogenomics |
+| [FastTree](https://morgannprice.github.io/fasttree/) | Phylogenetic inference |
+| [FastANI](https://github.com/ParBLiSS/FastANI) | Average nucleotide identity |
+| [GTDB-Tk](https://github.com/Ecogenomics/GTDBTk) | Genome-based classification |
+| [TYGS](https://tygs.dsmz.de/) | Genome-based taxonomy and dDDH |
+| [BLAST](https://blast.ncbi.nlm.nih.gov/) | Sequence similarity searches |
+| [Clinker](https://github.com/gamcil/clinker) | Comparative gene cluster visualisation |
+| [iTOL](https://itol.embl.de/) | Phylogenetic tree visualisation and annotation |
+
+## Reproducing the analyses
+
+This repository is a record of the analyses undertaken during the project, rather than a fully automated end-to-end pipeline.
+
+Start with the relevant directory and inspect its commands and input lists. Where available, Conda environment YAML files and package lists document the software environment. Some commands assume that input files have already been downloaded or linked, that Conda environments have been created, or that local paths have been configured.
+
+Review commands before executing them: some contain machine-specific paths, download operations or file-removal commands. Large input datasets and computational intermediates may need to be obtained or regenerated separately.
+
+The manuscript and supplementary information provide the scientific context and details of the analyses. Public genome databases and taxonomic classifications change over time; use the recorded assembly accessions, software versions and database releases when reproducing the original results.
+
+## Data availability and citation
+
+Accession numbers for the newly sequenced isolates and full bibliographic information should be obtained from the accompanying article. Public comparative genome accession lists and metadata are provided in the directories linked above.
+
+If you use these analyses, please cite the accompanying article by Popović Milovanović and colleagues in *Microbial Genomics*. The DOI will be added here once available.
+
+## Contact
+
+For questions about the computational analyses or repository contents, contact David J. Studholme or open a [GitHub issue](https://github.com/davidjstudholme/pectobacterium-from-pepper/issues).
