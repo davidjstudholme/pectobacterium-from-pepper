@@ -4,13 +4,13 @@ This repository documents the bioinformatics methods, workflow and results assoc
 
 **Genome sequences of soft-rot bacteria isolated from pepper in Serbia belonging to a divergent lineage of *Pectobacterium brasiliense***
 
-Tatjana Popović Milovanović, Renata Ilicic, Nenad Trkulja, Vojislav Trkulja, Aleksandra Jelušić, Nikola Đorđević and David J. Studholme.
+Tatjana Popović Milovanović, Renata Iličić, Nenad Trkulja, Vojislav Trkulja, Aleksandra Jelušić, Nikola Đorđević and David J. Studholme.
 
 Accepted for publication in *Microbial Genomics* (December 2026). The full citation and DOI will be added when available.
 
 ## Background
 
-In September 2023, bacterial soft rot was observed on pepper (*Capsicum annuum*) in Serbia. Three isolates, PP1, PP2 and PP5, were characterised by pathogenicity tests, biochemical analyses, multilocus sequence analysis and whole-genome sequencing.
+In September 2023, bacterial soft rot was observed on pepper (*Capsicum annuum*) in Serbia. Five isolates (PP1–PP5) were characterised by pathogenicity tests, biochemical analyses and multilocus sequence analysis. Three representative isolates (PP1, PP2 and PP5) were selected for whole-genome sequencing.
 
 Comparative genomics placed the isolates within a divergent lineage of *P. brasiliense*. The study also investigated variation in accessory gene content, including endoglucanase S and a putative integrative and conjugative element (ICE) with similarities to ICEKp7.
 
@@ -113,9 +113,42 @@ Review commands before executing them: some contain machine-specific paths, down
 
 The manuscript and supplementary information provide the scientific context and details of the analyses. Public genome databases and taxonomic classifications change over time; use the recorded assembly accessions, software versions and database releases when reproducing the original results.
 
-## Data availability and citation
+## Data availability
 
-Accession numbers for the newly sequenced isolates and full bibliographic information should be obtained from the accompanying article. Public comparative genome accession lists and metadata are provided in the directories linked above.
+### Whole-genome sequencing
+
+The raw Illumina reads and draft genome assemblies for the three Serbian pepper isolates are available from NCBI under [BioProject PRJNA1423221](https://www.ncbi.nlm.nih.gov/bioproject/1423221). The BioProject also includes other isolates; the records relevant to this article are listed below.
+
+| Isolate | GenBank assembly | BioSample | SRA run | WGS master accession |
+| --- | --- | --- | --- | --- |
+| PP1 | [GCA_055485595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_055485595.1) | [SAMN55335832](https://www.ncbi.nlm.nih.gov/biosample/SAMN55335832) | [SRR37219468](https://www.ncbi.nlm.nih.gov/sra/SRR37219468) | [JBVFLC000000000](https://www.ncbi.nlm.nih.gov/nuccore/JBVFLC000000000) |
+| PP2 | [GCA_055485575.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_055485575.1) | [SAMN55335833](https://www.ncbi.nlm.nih.gov/biosample/SAMN55335833) | [SRR37219467](https://www.ncbi.nlm.nih.gov/sra/SRR37219467) | [JBVFLB000000000](https://www.ncbi.nlm.nih.gov/nuccore/JBVFLB000000000) |
+| PP5 | [GCA_055485555.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_055485555.1) | [SAMN55335834](https://www.ncbi.nlm.nih.gov/biosample/SAMN55335834) | [SRR37219466](https://www.ncbi.nlm.nih.gov/sra/SRR37219466) | [JBVFLA000000000](https://www.ncbi.nlm.nih.gov/nuccore/JBVFLA000000000) |
+
+### Multilocus sequence analysis (MLSA)
+
+Partial sequences of seven housekeeping genes from each of the five pepper isolates (PP1–PP5) were deposited in GenBank. The accession ranges below link to their first and last records.
+
+| Gene | GenBank accession range |
+| --- | --- |
+| *icdA* | [PZ054272](https://www.ncbi.nlm.nih.gov/nuccore/PZ054272) – [PZ054276](https://www.ncbi.nlm.nih.gov/nuccore/PZ054276) |
+| *proA* | [PZ054282](https://www.ncbi.nlm.nih.gov/nuccore/PZ054282) – [PZ054286](https://www.ncbi.nlm.nih.gov/nuccore/PZ054286) |
+| *gapA* | [PZ054267](https://www.ncbi.nlm.nih.gov/nuccore/PZ054267) – [PZ054271](https://www.ncbi.nlm.nih.gov/nuccore/PZ054271) |
+| *mdh* | [PZ054277](https://www.ncbi.nlm.nih.gov/nuccore/PZ054277) – [PZ054281](https://www.ncbi.nlm.nih.gov/nuccore/PZ054281) |
+| *rpoS* | [PZ054287](https://www.ncbi.nlm.nih.gov/nuccore/PZ054287) – [PZ054291](https://www.ncbi.nlm.nih.gov/nuccore/PZ054291) |
+| *dnaX* | [PZ054262](https://www.ncbi.nlm.nih.gov/nuccore/PZ054262) – [PZ054266](https://www.ncbi.nlm.nih.gov/nuccore/PZ054266) |
+| *recA* | [PZ239163](https://www.ncbi.nlm.nih.gov/nuccore/PZ239163) – [PZ239167](https://www.ncbi.nlm.nih.gov/nuccore/PZ239167) |
+
+### Comparative genome datasets
+
+The manuscript's phylogenomic analysis included 220 genome assemblies: the three newly sequenced isolates, 216 additional *P. brasiliense* assemblies and the *P. jejuense* outgroup. The assemblies were downloaded on 10 November 2026. The full list is provided in Supplementary Table S5 of the article; comparative MLSA sequence accessions are listed in Supplementary Table S2.
+
+- [Genome assembly accession list](01_genomes/assm_accs.txt)
+- [Genome identifiers and strain names](01_genomes/genomes.txt)
+- PhaME reference: *P. brasiliense* LMG 21371ᵀ ([GCA_000754695.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_000754695.1/)).
+- Phylogenomic outgroup: *P. jejuense* type strain ([GCA_026800125.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_026800125.1/)).
+
+## Citation
 
 If you use these analyses, please cite the accompanying article by Popović Milovanović and colleagues in *Microbial Genomics*. The DOI will be added here once available.
 
