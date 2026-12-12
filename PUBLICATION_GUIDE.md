@@ -27,7 +27,7 @@ The [main README](README.md#data-availability) lists the study sequence deposits
 | Fig. S3 | ANI heatmap; [retained PDF](12_fastani/pectobacterium_ANI_heatmap.pdf) |
 | Fig. S4 | Expanded phylogenomic and taxonomic placement; [taxonomic interpretation](TAXONOMY.md) |
 
-The retained accession list contains 220 unique entries; the retained GTDB-Tk summary contains 220 classifications with counts matching the proof. Links identify relevant retained records, not a claim of byte identity with the final typeset figures or supplementary tables. The article proof, supplementary PDF and TYGS report are not duplicated here.
+Accession-level reconciliation on 12 December 2026 confirmed exact equality of the four sets of 220 versioned GenBank assembly identifiers in Supplementary Tables S5 and S6, the retained accession list and the GTDB-Tk classification summary. This verifies membership, not every metadata field or numerical result. Links identify relevant retained records, not a claim of byte identity with the final typeset figures or supplementary tables. The article proof, supplementary PDF and TYGS report are not duplicated here.
 
 ## Phylogenomic dataset
 
