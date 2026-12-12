@@ -34,4 +34,8 @@ Independent counting of the [retained classification summary](13_GTDB-Tk/gtdbtk_
 
 **Figure 1.** Species-level assignments in the retained GTDB-Tk summary. The suffix _A is a GTDB provisional cluster label, not a formal species name. The outgroup accounts for the single *P. jejuense* record. The article notes that this release does not include the newly proposed 'P. nicotianae' as a separate entry.
 
+## Interpretation of GTDB assignments
+
+Supplementary Table S6 identifies skani v0.4.0 as the method for ANI and alignment fraction against GTDB representatives. All 220 assignments were obtained by ANI screening without phylogenetic placement. These estimates are distinct from the FastANI comparisons against nomenclatural type strains reported elsewhere in the article.
+
 The classifications, ANI matrix and phylogenomic tree represent different forms of evidence; none alone resolves nomenclature or establishes phenotype.

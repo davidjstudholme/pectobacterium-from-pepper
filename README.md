@@ -146,7 +146,7 @@ Partial sequences of seven housekeeping genes from each of the five pepper isola
 
 ### Comparative genome datasets
 
-The manuscript's phylogenomic analysis included 220 genome assemblies: the three newly sequenced isolates, 216 additional *P. brasiliense* assemblies and the *P. jejuense* outgroup. The assemblies were downloaded on 10 November 2026. The full list is provided in Supplementary Table S5 of the article; comparative MLSA sequence accessions are listed in Supplementary Table S2.
+The manuscript's phylogenomic analysis included 220 genome assemblies: the three newly sequenced isolates, 216 additional *P. brasiliense* assemblies and the *P. jejuense* outgroup. The assemblies were downloaded on 10 November 2026. All 220 versioned accession identifiers have been reconciled against Supplementary Tables S5 and S6 and the retained GTDB-Tk summary; the four sets agree exactly. The full list is provided in Supplementary Table S5 of the article; comparative MLSA sequence accessions are listed in Supplementary Table S2.
 
 - [Genome assembly accession list](01_genomes/assm_accs.txt)
 - [Genome identifiers and strain names](01_genomes/genomes.txt)
