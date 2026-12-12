@@ -6,7 +6,7 @@ This repository documents the bioinformatics methods, workflow and results assoc
 
 Tatjana Popović Milovanović, Renata Iličić, Nenad Trkulja, Vojislav Trkulja, Aleksandra Jelušić, Nikola Đorđević and David J. Studholme.
 
-Accepted for publication in *Microbial Genomics* (December 2026). The full citation and DOI will be added when available.
+Accepted for publication in *Microbial Genomics* on 30 November 2026 (article proof). DOI: [10.1099/mgen.0.001954](https://doi.org/10.1099/mgen.0.001954). Archived research resource: [10.5281/zenodo.25091597](https://doi.org/10.5281/zenodo.25091597).
 
 ## Background
 
@@ -15,6 +15,11 @@ In September 2023, bacterial soft rot was observed on pepper (*Capsicum annuum*)
 Comparative genomics placed the isolates within a divergent lineage of *P. brasiliense*. The study also investigated variation in accessory gene content, including endoglucanase S and a putative integrative and conjugative element (ICE) with similarities to ICEKp7.
 
 This repository provides a record of the computational analyses underlying the study, including commands, custom scripts, input lists, environment specifications and selected results.
+
+## Scientific documentation
+
+- [Article and supplementary material guide](PUBLICATION_GUIDE.md)
+- [Genome-based taxonomy and TYGS interpretation](TAXONOMY.md)
 
 ## Overview of the analyses
 
@@ -150,7 +155,7 @@ The manuscript's phylogenomic analysis included 220 genome assemblies: the three
 
 ## Citation
 
-If you use these analyses, please cite the accompanying article by Popović Milovanović and colleagues in *Microbial Genomics*. The DOI will be added here once available.
+If you use these analyses, please cite the accompanying article by Popović Milovanović and colleagues in *Microbial Genomics*. Article DOI: [10.1099/mgen.0.001954](https://doi.org/10.1099/mgen.0.001954). Cite the archived research resource where appropriate: [10.5281/zenodo.25091597](https://doi.org/10.5281/zenodo.25091597).
 
 ## Contact
 
