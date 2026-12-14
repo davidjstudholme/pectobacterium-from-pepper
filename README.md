@@ -160,3 +160,7 @@ If you use these analyses, please cite the accompanying article by Popović Milo
 ## Contact
 
 For questions about the computational analyses or repository contents, contact David J. Studholme or open a [GitHub issue](https://github.com/davidjstudholme/pectobacterium-from-pepper/issues).
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
